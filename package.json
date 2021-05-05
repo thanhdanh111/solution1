@@ -1,5 +1,5 @@
 {
-  "homepage": "https://thanhdanh111.github.io/shopweb",
+  "homepage": "https://thanhdanh111.github.io/solution1",
   "name": "device",
   "version": "0.1.0",
   "private": true,
@@ -22,8 +22,8 @@
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
